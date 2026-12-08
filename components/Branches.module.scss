@@ -1,0 +1,58 @@
+.section {
+  background: #000;
+  color: #fff;
+  padding-block: clamp(56px, 8vw, 110px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gutter);
+}
+
+.branch {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: clamp(24px, 3vw, 40px);
+  border-radius: 18px;
+  background: #151515;
+}
+
+.city {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 900;
+  font-size: clamp(48px, 7vw, 112px);
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+
+.info {
+  font-size: 16px;
+}
+
+.hours {
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: 2px;
+}
+
+.map {
+  align-self: flex-start;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: #fff;
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.2s var(--ease);
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
